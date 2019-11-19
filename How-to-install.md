@@ -18,6 +18,7 @@ DB_PORT=3306
 DB_DATABASE=laravel
 DB_USERNAME=root
 DB_PASSWORD=`
+
 4. Run php artisan key:generate
 5. Run php artisan migrate
 6. Run php artisan db:seed
